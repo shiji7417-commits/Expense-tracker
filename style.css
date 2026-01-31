@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fdeef4;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background: #ffffff;
+    width: 350px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+h1, h3 {
+    text-align: center;
+}
+
+.balance h2 {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.income-expense {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.income, .expense {
+    width: 45%;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.income {
+    background: #e8f9e9;
+    color: green;
+}
+
+.expense {
+    background: #fde2e2;
+    color: red;
+}
+
+form input, form select, form button {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    background: #f7a1c4;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f3f3f3;
+    margin: 5px 0;
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 6px;
+}
